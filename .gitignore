@@ -1,0 +1,49 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.secrets/
+*.key
+*.pem
+
+# Virtual environments and Python caches
+.venv/
+.venv-*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Local bot diagnostics and sales data
+/test.py
+/data/**/*.xlsx
+/data/**/*.csv
+!/data/template.xlsx
+!/data/demo_sales.xlsx
+!/data/check_sales_73567642.xlsx
+logs/
+*.log
+
+# Editors and temporary files
+.idea/
+.vscode/
+*.tmp
+*.swp
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini
